@@ -1,0 +1,227 @@
+{
+ "category": "games",
+ "about": "Game assets, game engines and effects. Not needed for houses.",
+ "source": "blender",
+ "count": 23,
+ "skills": [
+  {
+   "name": "collision-proxy",
+   "version": "1.0.0",
+   "description": "Collision proxy authoring for games including UCX/UHX naming, convex hulls, capsules, and simple collider meshes in Blender via MCP.",
+   "files": {
+    "skills/blender/collision-proxy/references/collider-recipes.md": "28e5048f5b87f80e608e0dda668ff3b94dafb6c040e8a0b7afea803f27d2b4e9",
+    "skills/blender/collision-proxy/references/engine-naming.md": "1fb5d09885ce99f4ede53f3f9c9506217aa0e3d95e74adf0d7408a48f4c3358d",
+    "skills/blender/collision-proxy/SKILL.md": "35c3b05ea2b31591cfe9c480730e2963887d7dcc88c80eb891d0c4abdc820af6"
+   }
+  },
+  {
+   "name": "genre-action-combat",
+   "version": "1.0.0",
+   "description": "Art direction for action, hack-and-slash, beat 'em up, and fighting-game readable combat spaces and prop language in Blender.",
+   "files": {
+    "skills/blender/genre-action-combat/references/combat-readability.md": "7bbd09cc139f4a601245f4f94a62431d9ddd3c1187088115ee381a677d122a56",
+    "skills/blender/genre-action-combat/SKILL.md": "ddc4f4337e4393a719686fbb361ea301068117785d437bc3786bd84dae6a5874"
+   }
+  },
+  {
+   "name": "genre-card-party-idle",
+   "version": "1.0.0",
+   "description": "Art direction for card games, deck builders, party games, idle/incremental, educational, and rhythm game presentational spaces in Blender.",
+   "files": {
+    "skills/blender/genre-card-party-idle/references/table-stage.md": "6cdf98f0183ee8184c4c32bc8a15a314656fb8efe024520b6a4ef3d9e18f0d27",
+    "skills/blender/genre-card-party-idle/SKILL.md": "c99cc3778d6116478fb5e429145fbbf547f146caa49a61d2fbc7bd903a84b4ae"
+   }
+  },
+  {
+   "name": "genre-metroidvania-roguelike",
+   "version": "1.0.0",
+   "description": "Art direction for metroidvania, roguelike, and roguelite games in Blender with biome gates, room modules, and run-readable props.",
+   "files": {
+    "skills/blender/genre-metroidvania-roguelike/references/module-kits.md": "7a864671fa732d9f5cb758c2abd011b46bfb120da286317da243aa797d88d70a",
+    "skills/blender/genre-metroidvania-roguelike/SKILL.md": "76a2081f80e1cae07e0965de51a5598f27faa202c5bfa24dc6dc5ae7ab1d0adf"
+   }
+  },
+  {
+   "name": "genre-narrative-vn",
+   "version": "1.0.0",
+   "description": "Art direction for visual novel, interactive movie, walking simulator, and story-driven presentation spaces in Blender.",
+   "files": {
+    "skills/blender/genre-narrative-vn/references/vn-backgrounds.md": "9b4f95ec8568d9503de95e9c0c82804da7d7796e65568d3d6bc463755ef600a7",
+    "skills/blender/genre-narrative-vn/SKILL.md": "1735186be7eac4a163bb386710935303140b9b643f9595a5e3597eb93f49f122"
+   }
+  },
+  {
+   "name": "genre-open-world-sandbox",
+   "version": "1.0.0",
+   "description": "Art direction for open world and sandbox games in Blender with biome landmarks, traversable scale, and discovery props.",
+   "files": {
+    "skills/blender/genre-open-world-sandbox/references/open-world-landmarks.md": "6dff673303ddef0d804a9ac739fad9fab9be60099bcdf4b5a301d4c4bbd710b2",
+    "skills/blender/genre-open-world-sandbox/SKILL.md": "13ecd9b25663d115e5295df190c1660c64e467362588ef7c7bd7f34ebf4bc589"
+   }
+  },
+  {
+   "name": "genre-puzzle-platformer",
+   "version": "1.0.0",
+   "description": "Art direction for puzzle and platformer games in Blender with readable interactables, jump volumes, and clear hazard language.",
+   "files": {
+    "skills/blender/genre-puzzle-platformer/references/platform-readability.md": "d97342f588a5d80d391b6a16e3ef0b66f15557f95d2b98a41b6f6fe1b93f2392",
+    "skills/blender/genre-puzzle-platformer/SKILL.md": "bc84121ef1cbaa8848d7f896e7de50984cafada33781d9cae949ad5b044b6fef"
+   }
+  },
+  {
+   "name": "genre-racing-sports",
+   "version": "1.0.0",
+   "description": "Art direction for racing and sports games in Blender with track landmarks, stadium kits, and high-speed readability.",
+   "files": {
+    "skills/blender/genre-racing-sports/references/speed-readability.md": "5ce588434b65f3d19f33e4e9a3a10e7cc5627ed9dd82119964ebd3ed6eb751d8",
+    "skills/blender/genre-racing-sports/SKILL.md": "76d5979443d3c1064453a1d93c5c99668f7d98fff5081a7c12437b4cb04532c8"
+   }
+  },
+  {
+   "name": "genre-rpg",
+   "version": "1.0.0",
+   "description": "Art direction for RPG, JRPG, CRPG, ARPG, and MMORPG worlds in Blender including loot rarity reads and region identity.",
+   "files": {
+    "skills/blender/genre-rpg/references/rpg-subtypes.md": "c127cfb9dbea69b24d1487f848cbdef5fb2adfe74ef95f9846cfc3fd3ed71337",
+    "skills/blender/genre-rpg/SKILL.md": "677769b0c5ecaa6d88922a9f0e388ab78311f600480d076d459dbdd0dc7ef2d9"
+   }
+  },
+  {
+   "name": "genre-shooter",
+   "version": "1.0.0",
+   "description": "Art direction for FPS, TPS, shooter, battle royale, and extraction-shooter maps and props in Blender with sightline and cover language.",
+   "files": {
+    "skills/blender/genre-shooter/references/br-extraction.md": "c21db93205a3ebfcfb47fe5d99f9c4a5e44495ef9d7171dd4b8e97ecd0045786",
+    "skills/blender/genre-shooter/references/fps-tps.md": "e50e2e2f538a85b7bdd622765e5ba523bf1ca7d42ddbae6c2dff5fa4823927c2",
+    "skills/blender/genre-shooter/SKILL.md": "2e26afab8838150687ed3120b5f9b62d8bf14f0ad7522f730699fc30ecd5f12e"
+   }
+  },
+  {
+   "name": "genre-soulslike",
+   "version": "1.0.0",
+   "description": "Art direction for soulslike games in Blender with monumental melancholy spaces, fog gates, bonfire landmarks, and lethal readability.",
+   "files": {
+    "skills/blender/genre-soulslike/references/souls-spaces.md": "978f32f4ce746bd1b881082a2eb50c56b7ac4e1051890fd68c73827d94003482",
+    "skills/blender/genre-soulslike/SKILL.md": "5aed9670100a27af1873f29eef7f0438d41c23b46711bac26d5399ca006352c4"
+   }
+  },
+  {
+   "name": "genre-stealth",
+   "version": "1.0.0",
+   "description": "Art direction for stealth-game spaces in Blender with shadow volumes, patrol-friendly layouts, and concealment materials.",
+   "files": {
+    "skills/blender/genre-stealth/references/stealth-layout.md": "e5d8b693ffac5cd335a9ed06601f92a90c18b19c2c5f6f7e10c60e18dd2db9ec",
+    "skills/blender/genre-stealth/SKILL.md": "c0f465acb37d661ee9712d85e2a164f8f4f4a2c4a4cdbabe2441ca499385737e"
+   }
+  },
+  {
+   "name": "genre-strategy-sim",
+   "version": "1.0.0",
+   "description": "Art direction for strategy, RTS, turn-based strategy, tower defense, MOBA, city builder, colony sim, and simulation games in Blender.",
+   "files": {
+    "skills/blender/genre-strategy-sim/references/sim-props.md": "2c516e4fd208cca4bed7f22ca19396334f45860660d3c44537b37bb97cd2512a",
+    "skills/blender/genre-strategy-sim/references/strategy-cameras.md": "7bc94f6d3bbd99352d4d55a5185445eabd9d59e4292ac0cdf7dd6f521fd48357",
+    "skills/blender/genre-strategy-sim/SKILL.md": "18caa20a9f0b306a2bcd72377b5bb82f2dc1a97d0de647e83caaf5269cdea1e5"
+   }
+  },
+  {
+   "name": "genre-survival",
+   "version": "1.0.0",
+   "description": "Art direction for survival and survival-horror gameplay spaces in Blender emphasizing resource props, crafting readability, and tension routes.",
+   "files": {
+    "skills/blender/genre-survival/references/survival-reads.md": "8bb42faa63a060d15d59132342d52324850db4eba56ae45890b1fe6d5aaa0d9c",
+    "skills/blender/genre-survival/SKILL.md": "489f09af57c57bfb89a7c08ed37f05ee68a25715953515465cf87859ff31fd53"
+   }
+  },
+  {
+   "name": "godot-export",
+   "version": "1.0.0",
+   "description": "Godot-specific Blender export favoring GLTF/GLB with correct scale, materials, animation clips, and collision shapes via MCP.",
+   "files": {
+    "skills/blender/godot-export/references/godot-checklist.md": "9949c5db48c5dcfb59d62869fe5c5429fea2ce6d5985f2f1b224ca3f98e98db2",
+    "skills/blender/godot-export/SKILL.md": "262eeeffea3a67c7ab5c8165f8ec92f7605b63fd97c878acc92e4c25812ee96b"
+   }
+  },
+  {
+   "name": "hard-surface",
+   "version": "1.0.0",
+   "description": "AAA hard surface modeling for sci-fi, industrial, military, vehicles, weapons, robotics, and mechanical props. Use for boolean/bevel workflows, panel lines, greebles, chamfers, and manufacturing-accurate surfaces in Blender via MCP.",
+   "files": {
+    "skills/blender/hard-surface/references/boolean-workflow.md": "ee7a74ab530d40741864218f8604861d70b856ce478943b784235b6c7831df0c",
+    "skills/blender/hard-surface/references/greeble-patterns.md": "289815eab3a92ac2ebb071f75423945f5d00015b29e693dafa37fc3bd857cdb3",
+    "skills/blender/hard-surface/SKILL.md": "353ea5be095fd3cc9d3b4651a23087e3b20b43eb8a0759f99c227031ae96cb37"
+   }
+  },
+  {
+   "name": "lod-pipeline",
+   "version": "1.0.0",
+   "description": "Dedicated LOD generation, naming, screen-size targets, and validation for game meshes in Blender via MCP.",
+   "files": {
+    "skills/blender/lod-pipeline/references/lod-budgets.md": "188a4f4f8d9859cf1fa06629921569a86ac3902eb1c9fe60bc80f73ee18432c8",
+    "skills/blender/lod-pipeline/references/lod-validation.md": "8d49b435f95e690dbc1e94995bc6c4fc6070bb551fe24c08baefc16675e8dbfe",
+    "skills/blender/lod-pipeline/SKILL.md": "8025238b3ef5238e9d5304d8014645df2889e0fc09aa5d86de5fea57eafd5b0e"
+   }
+  },
+  {
+   "name": "meshy-3d",
+   "version": "1.0.0",
+   "description": "Use when generating a Blender asset from a prompt or images with Meshy, or retexturing an existing model. Invoke for Meshy, text-to-3D, image-to-3D, multi-image-to-3D, and Meshy retexture.",
+   "files": {
+    "skills/blender/meshy-3d/SKILL.md": "797387e5aa857a98435c3f4d83e30b274dcaeff7c3c59f6ece53fee3590e781a"
+   }
+  },
+  {
+   "name": "physics-sim",
+   "version": "1.0.0",
+   "description": "Rigid body, soft body, and destruction setups in Blender including constraints, cell fracture debris, and baked caches via MCP.",
+   "files": {
+    "skills/blender/physics-sim/references/destruction-pipeline.md": "d27703a48f8bd34f551a7cf1c304b838e68dcf30cb07dff4e7745cdbd89526e5",
+    "skills/blender/physics-sim/references/rigid-body-presets.md": "f1a1bd9a809ca365b4f3d3093fbbc202d98777568f60f6853045865cd61d6411",
+    "skills/blender/physics-sim/references/sim-bake-checklist.md": "643f42157009f8b653abee9382d126d5d49b7d9bbf46d49c1e434ad08ee8c406",
+    "skills/blender/physics-sim/SKILL.md": "fa6a137145e5917b819b9948fcbae3614d3373190175193269ad152c67082d7c"
+   }
+  },
+  {
+   "name": "unity-export",
+   "version": "1.0.0",
+   "description": "Unity-specific Blender export for scale, axis, materials, humanoid/generic rigs, LODs, and collision import via MCP.",
+   "files": {
+    "skills/blender/unity-export/references/unity-checklist.md": "07828d5975162227f2324d723e58deff43821e488da33b3772cd517a5c7d9a92",
+    "skills/blender/unity-export/references/unity-materials.md": "90b3edb37a5b1d535c8bddb02df9d28eeaad2ea16d0b931294c8366d74fc728b",
+    "skills/blender/unity-export/SKILL.md": "a3d58deb6512e979a4a3cdcfeafde97c6bfb5c743975025bd58279a73bcb452a"
+   }
+  },
+  {
+   "name": "unreal-export",
+   "version": "1.0.0",
+   "description": "Unreal Engine-specific Blender export for FBX scale, LODs, UCX collision, sockets, materials, and skeletal mesh workflows via MCP.",
+   "files": {
+    "skills/blender/unreal-export/references/ucx-naming.md": "dbe9bcb9f1ac477c0b0dccc912e15e5c9eb221c7e1abe678d5b3aa2e22191a65",
+    "skills/blender/unreal-export/references/unreal-checklist.md": "5b8c6f5cbeac3bd7c7c8d18df65d0a16f8e4b39a54876625cf7bd0d88ce531c8",
+    "skills/blender/unreal-export/SKILL.md": "9109f7964bb14d3bbad2a5f97fc7a0612317f5790dff638642801d1ea81f5a01"
+   }
+  },
+  {
+   "name": "vehicle-artist",
+   "version": "1.0.0",
+   "description": "Dedicated vehicle modeling for cars, trucks, aircraft, ships, boats, mechs, and transit assets with proportion, panel flow, and game LOD awareness in Blender via MCP.",
+   "files": {
+    "skills/blender/vehicle-artist/references/proportion-blockout.md": "19b62ebf639cb0a8f920f19b3e5563b9fce34640900b84b75a121dc8627e3008",
+    "skills/blender/vehicle-artist/references/vehicle-lod-targets.md": "fee8c1c527aaef49787339537b5e1cc162dfdd0fdb5b1603c6d96607816f74e6",
+    "skills/blender/vehicle-artist/references/vehicle-object-split.md": "fbe75056f19a9f2a13ea3ed200cb23a2be0401a68c2c884d0412c5c88a4ed79b",
+    "skills/blender/vehicle-artist/SKILL.md": "5a2414566399167883d947e0cbf5149ca056b52334d2a5ad341948f6241db6b8"
+   }
+  },
+  {
+   "name": "vfx-fx",
+   "version": "1.0.0",
+   "description": "Cinematic and game VFX in Blender including smoke, fire, particles, trails, and Geometry Nodes FX setups via MCP.",
+   "files": {
+    "skills/blender/vfx-fx/references/fx-timing-brief.md": "e230decf5efb23bf26310a1ff63175f3ec156b7a9052f88af4888a809f2aa821",
+    "skills/blender/vfx-fx/references/game-fx-export.md": "bfe4e4e16350ebafcea1a2c3264d909df06bf24f5a58b3d4e8f6cd909b5bba09",
+    "skills/blender/vfx-fx/references/volume-domain-rules.md": "d52798361bd001faf7a578143f6dded239f064600093a43f63e0d594be72be54",
+    "skills/blender/vfx-fx/SKILL.md": "4ea783380362cab44aa635f5cc967e46d6b1bf74061341a576aa4f37b3c72b0c"
+   }
+  }
+ ]
+}

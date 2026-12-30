@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "best-cad-mcp": {
+      "command": "cmd.exe",
+      "args": ["/c", "cd /d C:\\CAD\\AutoCAD-Claude && C:\\PATH\\TO\\Python315\\Scripts\\cad-mcp.exe"],
+      "env": {
+        "CAD_MCP_TOOL_PROFILE": "core",
+        "CAD_MCP_WORKSPACE_ROOT": "C:\\CAD\\AutoCAD-Claude"
+      }
+    }
+  }
+}

@@ -1,0 +1,403 @@
+{
+ "category": "styles",
+ "about": "Artistic styles and moods. Every other Blender skill falls in here.",
+ "source": "blender",
+ "count": 41,
+ "skills": [
+  {
+   "name": "analog-found-footage-horror",
+   "version": "1.0.0",
+   "description": "Analog, VHS, CRT, and found-footage horror aesthetics for Blender shots including camera imperfections and documentary framing.",
+   "files": {
+    "skills/blender/analog-found-footage-horror/references/found-footage-camera.md": "70d39bcc7c6908247a32a15424964e8028ae77e2541f6eea7c7d414e925bfce8",
+    "skills/blender/analog-found-footage-horror/references/vhs-comp.md": "5f7774dfd77ffbd3118d1216653c14dea0d3a618b63ada9d85afaa7caf0fbf60",
+    "skills/blender/analog-found-footage-horror/SKILL.md": "d847723638791210fa207b08fa97c6b32a096ab2bda779fe4c9aeb475fcd84ae"
+   }
+  },
+  {
+   "name": "anime-style",
+   "version": "1.0.0",
+   "description": "Anime and cel-shaded art direction for Blender with hard color breaks, toon shaders, clean silhouettes, and anime proportion language.",
+   "files": {
+    "skills/blender/anime-style/references/anime-proportion.md": "da1491ff6ab873a6b3caf0d61be916d667fc50c5a8cb6f45259c1cf13d13aee1",
+    "skills/blender/anime-style/references/cel-shader-setup.md": "33358afbcd5a35a5768d206ee84d771369ef6d7542443cc6da652a677cd34c49",
+    "skills/blender/anime-style/SKILL.md": "db0cd6332505265cca20828f5a4042db8fb5db5751fb3fc020c49b97f31ea74f"
+   }
+  },
+  {
+   "name": "apocalypse-worlds",
+   "version": "1.0.0",
+   "description": "Apocalyptic and dystopian world art direction for Blender including post-apocalyptic, zombie, alien invasion, post-human, dystopian, and utopian contrast sets.",
+   "files": {
+    "skills/blender/apocalypse-worlds/references/dystopia-utopia.md": "bed1a7e8b4217d3d9546818f6f804843caecd66f3617f67242b2a67b6366bbac",
+    "skills/blender/apocalypse-worlds/references/wasteland.md": "947d36ff9b2d24d55c1f98d289a88b72b07737868ee166c924520b2bd882c374",
+    "skills/blender/apocalypse-worlds/SKILL.md": "20231b4b129f9c07fa169e47a53193152dbaa5b5a861ca283e7c3f63a849ac88"
+   }
+  },
+  {
+   "name": "biome-worlds",
+   "version": "1.0.0",
+   "description": "Biome and setting art direction for Blender covering underwater, desert, arctic, jungle, underground, and floating-island environments.",
+   "files": {
+    "skills/blender/biome-worlds/references/biome-cheatsheet.md": "5472b732b9da60a1e24221d486fb8782d87179b82a8137c02d2d1311994328a1",
+    "skills/blender/biome-worlds/SKILL.md": "3989f679d289b1d4455fe9b40804a6351d61587caf893c90f04e25469a799423"
+   }
+  },
+  {
+   "name": "body-horror-style",
+   "version": "1.0.0",
+   "description": "Body horror art direction for Blender focusing on flesh wrongness, mutation, fusion, and visceral material storytelling.",
+   "files": {
+    "skills/blender/body-horror-style/references/mutation-cues.md": "a0f709aaf05e8902006966b1df03d587f27914afffe365b4d095759e06d550d0",
+    "skills/blender/body-horror-style/SKILL.md": "a4fb0440ef386441a98eaafdae5b80e9488eae2ec7e8490036fbedfde05317d3"
+   }
+  },
+  {
+   "name": "brutalist-mood",
+   "version": "1.0.0",
+   "description": "Brutalist and concrete-monument mood direction for Blender architecture and scenes with raw concrete, monumental scale, and austere composition.",
+   "files": {
+    "skills/blender/brutalist-mood/references/brutalist-forms.md": "38f291c3036d6c4c90550764fd841c7e2de62cb561759cab97fa0ce52903e00a",
+    "skills/blender/brutalist-mood/SKILL.md": "b59a857a600d8c7c38ae7bf6663dad494ce64f30a03edae527bdb449774e3141"
+   }
+  },
+  {
+   "name": "cartoon-style",
+   "version": "1.0.0",
+   "description": "Cartoon art direction for Blender with squash-stretch readable shapes, bold colors, and graphic silhouettes for games and animation.",
+   "files": {
+    "skills/blender/cartoon-style/references/cartoon-shape-language.md": "79b93e6725c7b3dd0e7a314b7fd94bf0f5cb84d06850766b5d39c524fcc54d54",
+    "skills/blender/cartoon-style/SKILL.md": "9825cdd0501fed306ee94f05820d1a84198b9a007c50a16bf3a5aee4ea43b0fe"
+   }
+  },
+  {
+   "name": "chibi-style",
+   "version": "1.0.0",
+   "description": "Chibi and SD proportion art direction for Blender characters with oversized heads, simplified anatomy, and cute silhouette rules.",
+   "files": {
+    "skills/blender/chibi-style/references/chibi-proportions.md": "456405076c0acae6ae3bc6186faa1839f9c2c17635070bd498daf7bd043eaa5d",
+    "skills/blender/chibi-style/SKILL.md": "8359bbfaba12b298c4028c7a0bb1d1ed9a0c28ab40ea18d44e021c1ea28030fd"
+   }
+  },
+  {
+   "name": "comic-book-style",
+   "version": "1.0.0",
+   "description": "Comic book and graphic-novel art direction for Blender with ink-line emphasis, halftone cues, and high-contrast framing.",
+   "files": {
+    "skills/blender/comic-book-style/references/ink-tone.md": "82e66dc1bc846836e762bbd54de742ef36d0be3e084569300ad2535e7ff0829b",
+    "skills/blender/comic-book-style/SKILL.md": "82833b34215774d2ee2df3f2ef3055340322e3b0112f869e60fd6f6c4cd09735"
+   }
+  },
+  {
+   "name": "cosmic-eldritch-horror",
+   "version": "1.0.0",
+   "description": "Cosmic, eldritch, and Lovecraftian horror art direction for Blender with non-Euclidean cues, impossible scale, and incomprehensible forms.",
+   "files": {
+    "skills/blender/cosmic-eldritch-horror/references/eldritch-forms.md": "0faeb5fdaade59864d6551548caeef39e5b336afc6864a9f4aa3d5b2433777da",
+    "skills/blender/cosmic-eldritch-horror/SKILL.md": "e8300004e948d25dfe22fd203234b5788797790e81b71f2bdb8af27f5ba28621"
+   }
+  },
+  {
+   "name": "cozy-wholesome-mood",
+   "version": "1.0.0",
+   "description": "Cozy, cute, wholesome, relaxing, and peaceful mood direction for Blender assets and scenes.",
+   "files": {
+    "skills/blender/cozy-wholesome-mood/references/cozy-palette.md": "d52c4e2a8b2081d30466a0808b2df1905e4db4768e149a3d32ad5dd0c5170181",
+    "skills/blender/cozy-wholesome-mood/SKILL.md": "66acfd75a99beb56174e5b318a8af23d364daede3f81999a0525d767ecd2e9c3"
+   }
+  },
+  {
+   "name": "dark-gritty-mood",
+   "version": "1.0.0",
+   "description": "Dark, grim, gritty, rusty, abandoned, decayed, industrial, lonely, and melancholic mood direction for Blender.",
+   "files": {
+    "skills/blender/dark-gritty-mood/references/gritty-materials.md": "25ec84b1a6637c831f66f58de351a9b44e085383390ef6fc51e340de030b9aa5",
+    "skills/blender/dark-gritty-mood/SKILL.md": "30de630a0278f4b0e8690bca0858f127448cfbb4b3884d45b54853f2a5f9c53e"
+   }
+  },
+  {
+   "name": "dream-surreal-mood",
+   "version": "1.0.0",
+   "description": "Dreamlike, surreal, mysterious, mystical, hopeful, and chaotic mood direction for Blender scenes.",
+   "files": {
+    "skills/blender/dream-surreal-mood/references/surreal-devices.md": "6a50e62a43322c61e5a25b2ea75f3aa0b7878e40edefef4698dfffac97a7ccbc",
+    "skills/blender/dream-surreal-mood/SKILL.md": "610484250488b7f5ce6ed0dc0ef2a5567a792550cda8de1209b84ebf65dc1003"
+   }
+  },
+  {
+   "name": "dream-weirdcore-style",
+   "version": "1.0.0",
+   "description": "Dreamcore, weirdcore, and traumacore-inspired art direction for Blender with nostalgic wrongness, liminal nostalgia, and surreal childhood spaces.",
+   "files": {
+    "skills/blender/dream-weirdcore-style/references/dreamcore-cues.md": "8edb025ed97b053a524fea93390b327e8d404ed3dc9ee01984ec54b94ebfab89",
+    "skills/blender/dream-weirdcore-style/SKILL.md": "1622576f356b60594e2505ebb6bb53d39039feb64cd502d01f9a10116cdb1589"
+   }
+  },
+  {
+   "name": "fantasy-worlds",
+   "version": "1.0.0",
+   "description": "Fantasy world-building art direction for Blender covering medieval, high fantasy, dark fantasy, and urban fantasy asset language.",
+   "files": {
+    "skills/blender/fantasy-worlds/references/dark-fantasy.md": "7e1408aa4ffa6d1a55c40472d4de5265d3b2a25aa9654cfdc161001e61bf9165",
+    "skills/blender/fantasy-worlds/references/high-fantasy.md": "4f9a16a88d970891d624b6fc1dcc202703f5fd01feab768d60302aebfa0399ad",
+    "skills/blender/fantasy-worlds/references/medieval.md": "2a23cfce2b16c31cf0bdccfbe7a196bb3464ee35a0bfe87414ecd9b047cc3d08",
+    "skills/blender/fantasy-worlds/references/urban-fantasy.md": "e70df9f50760789a916778611954347405b555c25b91efeae97d7a8c19a295da",
+    "skills/blender/fantasy-worlds/SKILL.md": "6586b1353684f32be7a5aee74e7e0746b67d706d155e05395c69622b22412887"
+   }
+  },
+  {
+   "name": "folk-horror-style",
+   "version": "1.0.0",
+   "description": "Folk horror art direction for Blender with rural ritual uncanny, pastoral daylight dread, and community-wrongness storytelling.",
+   "files": {
+    "skills/blender/folk-horror-style/references/folk-motifs.md": "076d99093765dc3fe0a546ded7f55ee687dd24406e7dd1c304d2df84e4d18a19",
+    "skills/blender/folk-horror-style/SKILL.md": "2244503d14789a67ef575110b5021532903649ee057b3d6b41d78cd93bce9987"
+   }
+  },
+  {
+   "name": "frutiger-aero-style",
+   "version": "1.0.0",
+   "description": "Frutiger Aero art direction for Blender with glossy skeuomorphism, aqua UI cues, nature-tech optimism, and mid-2000s futurism.",
+   "files": {
+    "skills/blender/frutiger-aero-style/references/aero-cues.md": "c20a6844fc591a645ef50ccc2f67142791912fd30ed2ed7d2076af1595864735",
+    "skills/blender/frutiger-aero-style/SKILL.md": "df1f254eb43008ec596929bf5a4637edca7890efacff01175b0ad29c08be8d4d"
+   }
+  },
+  {
+   "name": "hand-painted-style",
+   "version": "1.0.0",
+   "description": "Hand-painted texture art direction for Blender with brushwork albedo, soft value transitions, and stylized PBR restraint.",
+   "files": {
+    "skills/blender/hand-painted-style/references/paint-workflow.md": "e1bd3e0cc8c7e64c8702df3f8f582365ffe2d47551a838e3ba166cbbaf1b0cda",
+    "skills/blender/hand-painted-style/SKILL.md": "fd8c4418c2f3c51ddb494d51a558b935dc6c3de7aa9bf65f45349e4b1aa0022f"
+   }
+  },
+  {
+   "name": "hd-2d-style",
+   "version": "1.0.0",
+   "description": "HD-2D art direction combining pixel characters/sprites with 3D environments, depth of field, and theatrical lighting.",
+   "files": {
+    "skills/blender/hd-2d-style/references/hd2d-stack.md": "e89724747037ac869dd941e96ad027b54d4becac7036aa916a58d7ac8857ec29",
+    "skills/blender/hd-2d-style/SKILL.md": "99e8833cee66d720b662643f51eb5ca42643ed35228d953a178eafe86c25b9c3"
+   }
+  },
+  {
+   "name": "historical-worlds",
+   "version": "1.0.0",
+   "description": "Historical and period world art direction for Blender including Western, pirate, samurai/ninja, Viking, ancient Egypt/Greece/Rome, Victorian, modern, and military eras.",
+   "files": {
+    "skills/blender/historical-worlds/references/military-eras.md": "ff9fe32020c23210f460b7b016de7e3a20b8f73a7531d13cc684f45a872487de",
+    "skills/blender/historical-worlds/references/period-materials.md": "7d2a678f234c48419f38c249aa26b8fb28c6c9464dba2b9a137434799bffbb7a",
+    "skills/blender/historical-worlds/SKILL.md": "4c1dfa736de10462bd362e4f438ce3d8f1862aeb04502d7a3cfbd8b1b3cbb2d3"
+   }
+  },
+  {
+   "name": "horror-style",
+   "version": "1.0.0",
+   "description": "Psychological horror art direction for Blender assets inspired by Silent Hill, Resident Evil, Chilla's Art, Fear to Fathom, and Iron Lung. Use for sparse industrial environments, analog aesthetics, and tension-driven lighting.",
+   "files": {
+    "skills/blender/horror-style/references/analog-props.md": "b7559517815ef381d275ebd2ca93981b363041e8f0a806ffbf79458f5b69373f",
+    "skills/blender/horror-style/references/horror-layouts.md": "5a344c78d4c45433647323b853156705a128290ceb78a474f9677d80f3f94192",
+    "skills/blender/horror-style/SKILL.md": "ba007d86309da1569e30972f04d67ff2f2ed405b3c6d6a806642c0180ecae847"
+   }
+  },
+  {
+   "name": "indie-horror-aesthetics",
+   "version": "1.0.0",
+   "description": "Indie horror aesthetic pack for Blender covering Silent Hill, Fear to Fathom, Puppet Combo, corporate horror, cabin/forest/hospital horror, and related looks.",
+   "files": {
+    "skills/blender/indie-horror-aesthetics/references/corporate-horror.md": "f7f9ad64c458b5c5335b11753fa511ccfa88b8a03c0b728c284c6235c5c16335",
+    "skills/blender/indie-horror-aesthetics/references/fear-to-fathom.md": "a34dbadf1b6690824aa5a31d98e61cfaf65b7b69795d309a7819419a67c6019c",
+    "skills/blender/indie-horror-aesthetics/references/location-horror.md": "88b729ffe460c015f102d380f9899a005193fe9ddfa903dbc8212484458cd977",
+    "skills/blender/indie-horror-aesthetics/references/puppet-combo.md": "194b8e70bd71ac6d373b363d0f31798186caefa2eda1fcacdda9c0ffd3e248b2",
+    "skills/blender/indie-horror-aesthetics/references/silent-hill.md": "64a6dd8966bd68f3fbfb5287ba9bda2f375810ab4391dbc3b4bbc12a94d5c78b",
+    "skills/blender/indie-horror-aesthetics/SKILL.md": "1017c5f6adf8b3b6cc83a7a41ce4fda573f662be6d026641ae6905da509f0e1e"
+   }
+  },
+  {
+   "name": "isometric-style",
+   "version": "1.0.0",
+   "description": "Isometric and strategy-game art direction for Blender including diorama framing, true-iso camera setup, readable silhouettes, and tile asset rules.",
+   "files": {
+    "skills/blender/isometric-style/references/iso-camera.md": "c1fc1882705994c7945f66863b6d274c6e5790b113e470abbd719dfcf32f0ba3",
+    "skills/blender/isometric-style/references/tile-footprints.md": "024eefec04a0e56d01e61419bb06307d7c8a2cfe6192947712963b5bdce15669",
+    "skills/blender/isometric-style/SKILL.md": "e6d15bb0b630709116109a60176c96e284a6a7760aacd53c6578c1f6c3e04a91"
+   }
+  },
+  {
+   "name": "liminal-space-style",
+   "version": "1.0.0",
+   "description": "Liminal space and Backrooms art direction for Blender with empty transitional architecture, wrong familiarity, and endless repetition.",
+   "files": {
+    "skills/blender/liminal-space-style/references/backrooms.md": "d3469dfc4f8e3ae3ac7c5a19c1e37d75a1c93403cd1080c1826bb94eb95f9c37",
+    "skills/blender/liminal-space-style/references/empty-public.md": "42254744fd7a8bafc76caa0506640f1d70476c9bfbf75ac554c83b0c83f82f49",
+    "skills/blender/liminal-space-style/SKILL.md": "b048ac56ef898ef3a4c528cc91581f51bb73e8a43442abf9d00a71f7ab31c6eb"
+   }
+  },
+  {
+   "name": "lowpoly-style",
+   "version": "1.0.0",
+   "description": "Low-poly art direction for Blender inspired by PS1/PS2, Lethal Company, Mouthwashing, and Fear to Fathom. Use for readable silhouettes, minimal polygons, simple materials, and strong atmosphere.",
+   "files": {
+    "skills/blender/lowpoly-style/references/ps1-aesthetic.md": "f893f3290c8cdf8bc4fa8590a21c88abd3146404e7f100bb86c57b7f89335c94",
+    "skills/blender/lowpoly-style/SKILL.md": "614123f0f61c42963be1fc854b87d6f4f57a1ac601c724bb81355dd83230d57f"
+   }
+  },
+  {
+   "name": "manga-style",
+   "version": "1.0.0",
+   "description": "Manga-inspired art direction for Blender emphasizing monochrome value design, speed lines, screentone feel, and manga panel staging.",
+   "files": {
+    "skills/blender/manga-style/references/manga-value-design.md": "7061dffe244006547aef61afe9d2b4bbcefc2c21212340ef97939b8da9a89a53",
+    "skills/blender/manga-style/SKILL.md": "32895485256920528b4d56794f4dfbbf4a317e6b5f0d328ea5088df438b6da08"
+   }
+  },
+  {
+   "name": "mascot-puppet-horror",
+   "version": "1.0.0",
+   "description": "Mascot and puppet horror art direction for Blender with cheerful brand characters made wrong, felt/foam materials, and uncanny performance.",
+   "files": {
+    "skills/blender/mascot-puppet-horror/references/mascot-cues.md": "89b042062fba08685d05840fec75240dc683889ca966f7f6f1b25d0b9a39b55c",
+    "skills/blender/mascot-puppet-horror/SKILL.md": "21de6064e1a8dafea6be9a4050f033d47b49db93db604dbd58f35eae075efd47"
+   }
+  },
+  {
+   "name": "minimalist-style",
+   "version": "1.0.0",
+   "description": "Minimalist and abstract-leaning art direction for Blender with reduced forms, limited palettes, and negative space.",
+   "files": {
+    "skills/blender/minimalist-style/references/reduction-rules.md": "12aa72a9f171c7a0fc89747bf85221c8e0f022b44aada31902700d427f8ac15d",
+    "skills/blender/minimalist-style/SKILL.md": "cd4cf9141a1c5c0b16b25c53c7fa9958addaddb4051e8eb9ce24f95565001b6d"
+   }
+  },
+  {
+   "name": "neon-retrofuturism",
+   "version": "1.0.0",
+   "description": "Neon, vaporwave, synthwave, and retrofuturistic mood/art direction for Blender with grid horizons, chrome, and dusk palettes.",
+   "files": {
+    "skills/blender/neon-retrofuturism/references/synthwave.md": "29fd2f3c100e8e8b5711cd9b2a1116407c36c279889263db78f97e7219feae6f",
+    "skills/blender/neon-retrofuturism/references/vaporwave.md": "daa1bcd4e13f68a983c4ef0bada121565c9fc8ac044dbbb0b9421d97a2c71eaf",
+    "skills/blender/neon-retrofuturism/SKILL.md": "06cf7b0d833b698e2129bf4285791ff616c45a738af84f3212fdbc4c45a4aed5"
+   }
+  },
+  {
+   "name": "noir-style",
+   "version": "1.0.0",
+   "description": "Noir art direction for Blender with high-contrast lighting, wet streets, silhouettes, and monochrome or limited-color grading.",
+   "files": {
+    "skills/blender/noir-style/references/noir-lighting.md": "6a241fd94eb4b7f1592733c9c2fb7cc6fcc9aaef2434697de42b81ecb035ede4",
+    "skills/blender/noir-style/SKILL.md": "f8179d4612fa288606116dfa42ac95bdba5cc9117677dc092ef716070616e039"
+   }
+  },
+  {
+   "name": "painterly-style",
+   "version": "1.0.0",
+   "description": "Painterly art direction spanning watercolor and oil-painting looks for Blender using soft edges, pigment texture, and illustrative lighting.",
+   "files": {
+    "skills/blender/painterly-style/references/oil-painting.md": "b3da6cd3f6565bc6ad3f1946a95d7e5b76175e46239f2f2662bea671d8fc98c5",
+    "skills/blender/painterly-style/references/watercolor.md": "5974fc5e46330809e5fdbf305181d012b5e258c46f92863005eb43c18ef5cbf0",
+    "skills/blender/painterly-style/SKILL.md": "a5b263460a1a384d56151bedf7163611df1df6bcb9fe298b74066c87ffbadbbe"
+   }
+  },
+  {
+   "name": "pixel-art-style",
+   "version": "1.0.0",
+   "description": "Pixel-art and texel-constrained art direction for Blender assets destined for pixel rendering, low-res textures, or HD-2D-adjacent pixel reads.",
+   "files": {
+    "skills/blender/pixel-art-style/references/texel-rules.md": "766896b1e93681d63cfa56e2ff2704c90dfb66b752033baccdac1c7e87ebac24",
+    "skills/blender/pixel-art-style/SKILL.md": "456abb3101ed885ec733ecbdeb9b9834b77d48e3fdb0b13a10e0040d54f15a34"
+   }
+  },
+  {
+   "name": "psx-horror-style",
+   "version": "1.0.0",
+   "description": "PS1/PSX-era horror art direction combining low-poly affine textures, limited color depth, fog, and psychological horror staging for Blender assets.",
+   "files": {
+    "skills/blender/psx-horror-style/references/psx-horror-budgets.md": "052625a244d6b32ca228de8cb36718251298ea3697bf51e607d47523d46f815e",
+    "skills/blender/psx-horror-style/references/psx-horror-palette.md": "3981ce818a6eb5f658da8e5e32a5f8ae02323ae0e0fd1133d22471350a6baa68",
+    "skills/blender/psx-horror-style/SKILL.md": "50e981f2544c40cebd765d13ea487568b9ff50ac173e38d167d5373fa303d815"
+   }
+  },
+  {
+   "name": "retro-16bit-style",
+   "version": "1.0.0",
+   "description": "Retro 16-bit art direction for Blender-assisted SNES/Genesis-era color richness, dither cues, and sprite-like clarity.",
+   "files": {
+    "skills/blender/retro-16bit-style/references/sixteen-bit-notes.md": "21165b16ecc4ad3a14e2a5ae6cc2dd5d1cf3d58bff301e45c3c593906b7e9d26",
+    "skills/blender/retro-16bit-style/SKILL.md": "ed44909913fc534a1960533b82381a35baca326830a52f2969af2a52997f7223"
+   }
+  },
+  {
+   "name": "retro-8bit-style",
+   "version": "1.0.0",
+   "description": "Retro 8-bit art direction for Blender-assisted pixel/low-res aesthetics inspired by NES-era constraints.",
+   "files": {
+    "skills/blender/retro-8bit-style/references/eight-bit-constraints.md": "91181be429d6d86c1f5224e32bfe2c8ae3dbfadb4107a65476f7397e3f209f2e",
+    "skills/blender/retro-8bit-style/SKILL.md": "0a079ab1525070e824d19da58f691a42ea9768e7ed17b37e6a0c2cf9d45eaa4a"
+   }
+  },
+  {
+   "name": "sci-fi-punk-worlds",
+   "version": "1.0.0",
+   "description": "Sci-fi and punk world art direction for Blender including hard sci-fi, space, cyberpunk, steampunk, dieselpunk, atompunk, solarpunk, biopunk, and clockpunk.",
+   "files": {
+    "skills/blender/sci-fi-punk-worlds/references/cyberpunk.md": "9bbe9d9f2c63fcaa17a3381f89b47f29ab47dce5ae2a7022ba546f8f079e2514",
+    "skills/blender/sci-fi-punk-worlds/references/diesel-atom.md": "da418e28eb332691a712316de1059e6961b5cf21ba8dbd6e39c4aba8da526a22",
+    "skills/blender/sci-fi-punk-worlds/references/hard-space.md": "24c30fe300fa1a516a2a5c7033284d85e1ed8d57bc95406fb12fa74d4b2b1906",
+    "skills/blender/sci-fi-punk-worlds/references/solar-bio-clock.md": "c2576dbd0deaf7f0b8b10ee518737db4e3e22535c750fdd45f91263b4d227677",
+    "skills/blender/sci-fi-punk-worlds/references/steampunk.md": "2ff823e9b2404803fb9af32c0bd038f55efc409d5dbf5235c18f7b07877a916e",
+    "skills/blender/sci-fi-punk-worlds/SKILL.md": "e1aaeddf86711bad2547b8ef445347a3f51c1e580472a06c91612fc60e2356f9"
+   }
+  },
+  {
+   "name": "stop-motion-craft-style",
+   "version": "1.0.0",
+   "description": "Stop-motion and craft aesthetics for Blender including claymation, paper craft, and handmade physical-material cues.",
+   "files": {
+    "skills/blender/stop-motion-craft-style/references/claymation.md": "48a8cb12df2d092d53ff63433e77ce949dea8be34388cda5e40f218727e7c6d1",
+    "skills/blender/stop-motion-craft-style/references/paper-craft.md": "a003368df85a64fd21c5638ab71124fb391aa2ad3b7e9812d0cd24b8e6765baa",
+    "skills/blender/stop-motion-craft-style/SKILL.md": "4459f37cfbbd0f9c812fa9c36c1a7206296413ec998ddb5d25f5299c29443cce"
+   }
+  },
+  {
+   "name": "stylized-style",
+   "version": "1.0.0",
+   "description": "Stylized art direction for Blender with shape language, exaggeration, color harmony, NPR rendering, and hand-painted asset workflows. Use for non-photorealistic game and animation projects.",
+   "files": {
+    "skills/blender/stylized-style/references/npr-shaders.md": "acba8c1818ab1099f4ad0ad7cacd8126b3274fd0ba6da55a30001b391e0d519c",
+    "skills/blender/stylized-style/references/palette-examples.md": "31dfc76206c76ad5831636e56020879573eda56a695948860b5b235a6e85fa9a",
+    "skills/blender/stylized-style/SKILL.md": "3e819081e503a6de37ae4f2e9ffc2fa54ba4b08808eeb764c2f2a19519094129"
+   }
+  },
+  {
+   "name": "vector-style",
+   "version": "1.0.0",
+   "description": "Vector-clean art direction for Blender with flat fills, sharp silhouettes, and UI-like graphic clarity.",
+   "files": {
+    "skills/blender/vector-style/references/vector-rules.md": "cbe438c8cdeb66a345c8754782fde60004e03fe657dc02d71b4c6d8dc69689ce",
+    "skills/blender/vector-style/SKILL.md": "ed736c9aaeb13152087dd743e3b3d9dadbbc14b10f764545413bb596338767e9"
+   }
+  },
+  {
+   "name": "visual-console-eras",
+   "version": "1.0.0",
+   "description": "Visual era art direction for Blender covering PS1–PS5 stylistic cues, retro arcade, DOS, CRT, VHS, and film-grain presentation.",
+   "files": {
+    "skills/blender/visual-console-eras/references/crt-vhs-film.md": "ef930b57e4fb88e674b9124393ab19180e8abac3a09abb1bb87d9d018214a6e7",
+    "skills/blender/visual-console-eras/references/ps1-ps2.md": "4a3a75bcbf8c806a9330cae49cb8f1a38eb72e79092d908065847e3961d118df",
+    "skills/blender/visual-console-eras/references/ps3-ps5.md": "7570e9bacc5eb1ad09a1a8624b497af6064cdb416ae77b0aa336823f239dd48b",
+    "skills/blender/visual-console-eras/SKILL.md": "1f8b5bd4909902ae48f3408cc8f5aa15f027fe95a35dc4929318a15ba315be6a"
+   }
+  },
+  {
+   "name": "voxel-style",
+   "version": "1.0.0",
+   "description": "Voxel and Minecraft-adjacent art direction for Blender with block grid modeling, limited palettes, and chunk-friendly assets.",
+   "files": {
+    "skills/blender/voxel-style/references/voxel-characters.md": "1e83c229b038898335710cbe6d0101eaa29d243114d91df0f72f55564c3f528b",
+    "skills/blender/voxel-style/references/voxel-grid.md": "70d5feccae4eba8f329c0ea959e50c3535bb2d71d2bdce5fe23bb7488c2ec190",
+    "skills/blender/voxel-style/SKILL.md": "1c1f73db79a3b1bab0a6ca90805a766328b1200965c6b4d70a34268514e52309"
+   }
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "house": {
+    "about": "Houses, interiors, pictures and walkthroughs. Install this one first.",
+    "source": "blender",
+    "skills": ["archviz", "asset-optimization", "blender-director", "blender-modeler", "camera-cinematography", "compositing", "environment-artist", "export-pipeline", "geometry-nodes", "lighting", "lookdev", "materials", "procedural-modeling", "prop-artist", "qa-review", "realistic-style", "rendering", "scene-assembly", "set-dressing", "texture-workflow", "uv-workflow", "vegetation-artist"]
+  },
+  "revit": {
+    "about": "Revit working method and MEP model review.",
+    "source": "revit",
+    "skills": ["bimbridge", "mep-review"]
+  },
+  "characters": {
+    "about": "People, creatures and movement. Not needed for houses.",
+    "source": "blender",
+    "skills": ["animation", "character-archetypes", "character-artist", "cloth-sim", "creature-artist", "hair-groom", "retopology", "rigging", "sculpting"]
+  },
+  "games": {
+    "about": "Game assets, game engines and effects. Not needed for houses.",
+    "source": "blender",
+    "skills": ["collision-proxy", "genre-*", "godot-export", "hard-surface", "lod-pipeline", "meshy-3d", "physics-sim", "unity-export", "unreal-export", "vehicle-artist", "vfx-fx"]
+  },
+  "styles": {
+    "about": "Artistic styles and moods. Every other Blender skill falls in here.",
+    "source": "blender",
+    "skills": ["*"]
+  }
+}

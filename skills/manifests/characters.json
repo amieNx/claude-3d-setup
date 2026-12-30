@@ -1,0 +1,101 @@
+{
+ "category": "characters",
+ "about": "People, creatures and movement. Not needed for houses.",
+ "source": "blender",
+ "count": 9,
+ "skills": [
+  {
+   "name": "animation",
+   "version": "1.0.0",
+   "description": "Game-ready animation in Blender including walk/run/idle cycles, combat, mechanical animation, camera animation, constraints, Graph Editor, and NLA workflows via MCP.",
+   "files": {
+    "skills/blender/animation/references/combat-animation.md": "9db8019516af22e7b5ec8a2cb7fcc4f4631029bcfeb01a4cb7be8dbb74b36c3f",
+    "skills/blender/animation/references/walk-cycle.md": "5ac01bfacc8d3daa864362a70b3751cfd32a17710708f6f2c93bd1afee77dd6a",
+    "skills/blender/animation/SKILL.md": "a7c5fcef13d4f68c017a3f5052194cea3b359e38fb0807eb308f8075b1f398d6"
+   }
+  },
+  {
+   "name": "character-archetypes",
+   "version": "1.0.0",
+   "description": "Character archetype art direction for Blender covering fantasy races, horror creatures, roles (knight, assassin, detective), and body types (mecha, android, chibi, etc.).",
+   "files": {
+    "skills/blender/character-archetypes/references/fantasy-ancestries.md": "271843960d85c73d5fa906f9e9631f9095fcbf68901e056c8b246a9d435d5999",
+    "skills/blender/character-archetypes/references/horror-bodies.md": "73285b1fd654e71dc072e3708c482e5f5388f7f8c10753a116b9155aea4d700a",
+    "skills/blender/character-archetypes/references/role-kits.md": "77a6c3dafde029fbf45aaf4958e99be8daba2a40b977e11157d26b3ac371881f",
+    "skills/blender/character-archetypes/references/scifi-bodies.md": "c25128d42c574b2038e1197b45ff8a5d49423359a9b50de57b47bd502cddd8fb",
+    "skills/blender/character-archetypes/SKILL.md": "8a105e03c2b67e6d129cc72016640b0ba0e2cafd36bc8560b1d1c993bebf57d4"
+   }
+  },
+  {
+   "name": "character-artist",
+   "version": "1.0.0",
+   "description": "AAA character modeling for human anatomy, stylization, facial topology, clothing, hair, and animation-ready meshes. Use for game characters, facial expressions, and production character assets in Blender via MCP.",
+   "files": {
+    "skills/blender/character-artist/references/body-proportions.md": "1e4b4259377a3e3d75047609ad54455978a5ac0fb44ef1e83765ebf18bc5be54",
+    "skills/blender/character-artist/references/facial-topology.md": "4374fbe740605e9b736d92c15a51371e3bb8a068f32d4a3eb21d73a47a400d8e",
+    "skills/blender/character-artist/SKILL.md": "bf51f1a2be3e8804b83a7ef97278e37308870aaff81c7aa2a3e012ff8c837054"
+   }
+  },
+  {
+   "name": "cloth-sim",
+   "version": "1.0.0",
+   "description": "Garment blockout, cloth simulation, pin groups, and bake to shape keys or caches for characters and props in Blender via MCP.",
+   "files": {
+    "skills/blender/cloth-sim/references/bake-targets.md": "b22280b49535d0adb569cc8ae8d9787c3816a7b6f34ef0277d00845d06a5da58",
+    "skills/blender/cloth-sim/references/cloth-settings-presets.md": "ab3b21ac096692aaeba8699d609afcd5ee9d2431af719fb8aac1ed5b70bc0515",
+    "skills/blender/cloth-sim/references/pin-and-collide.md": "2a67fb37f134ea44df0c2790d33b75c6f9aabc1229338fe367f466fc9abb12d6",
+    "skills/blender/cloth-sim/SKILL.md": "adc458f300a734c647ff3d4f83ea8c06fbb73859f0be89693d7057848175ea22"
+   }
+  },
+  {
+   "name": "creature-artist",
+   "version": "1.0.0",
+   "description": "AAA creature modeling for fantasy, aliens, monsters, and organic creature design with believable anatomy and movement. Use for creature blockouts, muscle flow, bone structure, and animation-ready creature assets in Blender via MCP.",
+   "files": {
+    "skills/blender/creature-artist/references/flying-creatures.md": "9fa9803d5c51c987ebc7e71d6b7a82a3b5d7eaf2b6c109f8d3ca076c220d99c4",
+    "skills/blender/creature-artist/references/quadruped-anatomy.md": "04b15116073da0bf31e1c8824e6915cb811bbd7d1b1892fbf19d8204e3370641",
+    "skills/blender/creature-artist/SKILL.md": "06176b12ab1b84fcfc0bc0d15952ff744948496908461a947da42c6f5ec3a0c7"
+   }
+  },
+  {
+   "name": "hair-groom",
+   "version": "1.0.0",
+   "description": "Hair and fur grooming in Blender using curves, particle hair, geometry nodes, and game hair-card workflows. Use for characters, creatures, and real-time hair cards via MCP.",
+   "files": {
+    "skills/blender/hair-groom/references/cinematic-vs-game.md": "038314ddd43e5488df1c2fb989cea30376f2e97a8ea280299bdc42d0ceeae684",
+    "skills/blender/hair-groom/references/groom-flow-regions.md": "b7324d260b110ee3806ed148ab5ba689ac481778964d54fe51b69cc34dfe6959",
+    "skills/blender/hair-groom/references/hair-card-atlas.md": "0644d49318c0cd12a75790e9b1041051916360fedb01fe4f703d250cb87b2e0f",
+    "skills/blender/hair-groom/SKILL.md": "e812c1c8a205515a811dbbd405e2529250bacee7726e8efa222bbd5b58400476"
+   }
+  },
+  {
+   "name": "retopology",
+   "version": "1.0.0",
+   "description": "Production retopology for animation-ready, low-poly, quad-dominant meshes with proper edge loops and efficient polygon flow. Use after sculpting or high-poly modeling before rigging and UV work in Blender via MCP.",
+   "files": {
+    "skills/blender/retopology/references/facial-retopo.md": "84803d2408683f77ecdf56048c73232e85a5ae5fceeb8bc361809d8875149c2b",
+    "skills/blender/retopology/references/game-cinematic-topo.md": "86a6325f1f6417fb2d944e6c7cc11cf05ec5c6ab254294a1028b9df667f95390",
+    "skills/blender/retopology/SKILL.md": "cbb994cb58dae09252fada1304f1de9f01a4eff1faec6dac5120427d10fff083"
+   }
+  },
+  {
+   "name": "rigging",
+   "version": "1.0.0",
+   "description": "Production rigging in Blender with armatures, IK/FK, constraints, weight painting, mechanical rigs, facial rigs, and drivers. Use before animation on deforming assets via MCP.",
+   "files": {
+    "skills/blender/rigging/references/humanoid-rig.md": "975f962367b681d879273671fbc26c111bbfd370eb2751bee3f6ea6a045659b8",
+    "skills/blender/rigging/references/mechanical-rig.md": "d6f9cbb73e44f0e54ec1d31ededf58b48c9a016ffc7051b6a543f083ef42410c",
+    "skills/blender/rigging/SKILL.md": "a5469b3a46f46e659b17e0afd0fb0b1c41751e60246205af785d1dc316a32f9a"
+   }
+  },
+  {
+   "name": "sculpting",
+   "version": "1.0.0",
+   "description": "Blender sculpting for organic and hard surface detail using Dyntopo, multiresolution, brushes, alpha workflow, wrinkles, and damage. Use when high-frequency surface detail is needed before retopology in Blender via MCP.",
+   "files": {
+    "skills/blender/sculpting/references/brush-guide.md": "84fe39b75498e31709e2f9b98b62eb671e1e4b6eecb6a949e1270fbc210e0f80",
+    "skills/blender/sculpting/SKILL.md": "fa84c5b530fe66ab335c6c766ffb10e49152b05b45adfbe316b0de306e3a98a0"
+   }
+  }
+ ]
+}

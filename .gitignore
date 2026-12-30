@@ -1,0 +1,19 @@
+# Secrets and personal settings
+.env
+claude_desktop_config.json
+*.key
+*.pem
+# Client work and heavy files never belong here
+*.dwg
+*.rvt
+*.rfa
+*.blend
+*.blend1
+*.ifc
+*.fbx
+*.mp4
+# Working files
+__pycache__/
+.venv/
+*.log
+*.db

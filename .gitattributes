@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+# Skills and knowledge files keep their exact bytes, or their checksums would change
+skills/** -text
+knowledge-base/** -text

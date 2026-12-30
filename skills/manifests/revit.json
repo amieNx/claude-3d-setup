@@ -1,0 +1,24 @@
+{
+ "category": "revit",
+ "about": "Revit working method and MEP model review.",
+ "source": "revit",
+ "count": 2,
+ "skills": [
+  {
+   "name": "bimbridge",
+   "version": null,
+   "description": "BIMBridge working method. Metric units, staged builds checked with capture_view, re-runnable stages tagged in Comments, short reports in the user's language. Read after revit-scripting for any build or edit task.",
+   "files": {
+    "skills/revit/bimbridge/SKILL.md": "d9868b3749c781c724dff2135c213c3d69457d275a094185ad524237060b7364"
+   }
+  },
+  {
+   "name": "mep-review",
+   "version": null,
+   "description": "Read-only MEP model review in Revit. Content summary, open connectors, ducts and pipes outside systems, system list, uninsulated runs, flat gravity pipes, electrical devices without circuit. Use before coordination meetings.",
+   "files": {
+    "skills/revit/mep-review/SKILL.md": "88fc929ac71110cccf0d33eb88f8076de26d7a424877583b4a748c76d71dec54"
+   }
+  }
+ ]
+}

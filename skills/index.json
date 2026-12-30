@@ -1,0 +1,47 @@
+{
+ "note": "Read this small file first. Open a manifest only for the category you need.",
+ "total": 97,
+ "categories": [
+  {
+   "category": "house",
+   "about": "Houses, interiors, pictures and walkthroughs. Install this one first.",
+   "count": 22,
+   "manifest": "skills/manifests/house.json"
+  },
+  {
+   "category": "revit",
+   "about": "Revit working method and MEP model review.",
+   "count": 2,
+   "manifest": "skills/manifests/revit.json"
+  },
+  {
+   "category": "characters",
+   "about": "People, creatures and movement. Not needed for houses.",
+   "count": 9,
+   "manifest": "skills/manifests/characters.json"
+  },
+  {
+   "category": "games",
+   "about": "Game assets, game engines and effects. Not needed for houses.",
+   "count": 23,
+   "manifest": "skills/manifests/games.json"
+  },
+  {
+   "category": "styles",
+   "about": "Artistic styles and moods. Every other Blender skill falls in here.",
+   "count": 41,
+   "manifest": "skills/manifests/styles.json"
+  }
+ ],
+ "shared": {
+  "skills/blender/references/asset-pipeline.md": "2931064fd43dec454c6d072e0e0a02a58ceb240ce023708c277fdf7da6a0475a",
+  "skills/blender/references/mcp-integration.md": "7046333c1e7f2a00452ee9dceb50c92e2ab93e6e2457b629482477fe00a47cb7",
+  "skills/blender/references/mcp-tools.md": "88d676455721d9ebc61612b490f1fdea3d83d1949be2c440a01d401c141ca761",
+  "skills/blender/references/naming-conventions.md": "3573b3dfecf813c18821922c62e815d9969a0c68349813769a7c3f526aafb3e5",
+  "skills/blender/references/polycount-budgets.md": "7745680c18fdc83ef06698b590c6af442a604766186a49a14861fa8d487a0a75",
+  "skills/blender/references/reference-analysis-template.md": "757ea985ff38840b2c734d44b4c6cdaed38840271a794b393c2a5e8e950f253c",
+  "skills/blender/references/reference-image-match.md": "92a19a52b533fc8b1e52d11be9fdd73d7f46e6cdf2811aca93f37f12d91eeae3",
+  "skills/blender/references/validation-checklist.md": "f865c62f1ac66881d67734bd72849d26f81fbeced5bc0bfd1e7b9506a8baf148",
+  "skills/blender/references/visual-match-checklist.md": "b01da34034e1f289ad4d01e463fb8cf757323b368f9ba346c00c09be1f6bfa5a"
+ }
+}

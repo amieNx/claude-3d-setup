@@ -1,0 +1,227 @@
+{
+ "category": "house",
+ "about": "Houses, interiors, pictures and walkthroughs. Install this one first.",
+ "source": "blender",
+ "count": 22,
+ "skills": [
+  {
+   "name": "archviz",
+   "version": "1.0.0",
+   "description": "Architectural visualization in Blender for interiors/exteriors with real-world scale, camera composition, PBR materials, and still/animation delivery via MCP.",
+   "files": {
+    "skills/blender/archviz/references/archviz-camera.md": "6c3697c0419fe740f653469cf9dd43bd303ae61bcc9f4c02402886fb1d021837",
+    "skills/blender/archviz/references/archviz-lighting.md": "96a6f30417469bebb2181fde5ed8bae122164d4a7884219dd8d0b8075f686fcb",
+    "skills/blender/archviz/SKILL.md": "3b74d2914d7ff31a017d1948fca6c746676f71b4ab80bc87c25c9a7aca1d28b8"
+   }
+  },
+  {
+   "name": "asset-optimization",
+   "version": "1.0.0",
+   "description": "Validates and optimizes Blender assets for polycount, topology, UV efficiency, material count, naming, collections, and game-ready performance. Use before export on all production assets via MCP.",
+   "files": {
+    "skills/blender/asset-optimization/references/lod-strategies.md": "3aeb430c3f00a7be39318d2959a9bc0fcbfa53e113fc3034ac0d1496c9830cc7",
+    "skills/blender/asset-optimization/SKILL.md": "37a0f4a04b9015ca892a4c87529737e900e77e58f3022b886e932ab5cb28533c"
+   }
+  },
+  {
+   "name": "blender-director",
+   "version": "1.0.0",
+   "description": "Use when starting any Blender asset task, planning a production pipeline, coordinating multiple disciplines, or matching a reference photo/concept art. Invoke for game-ready assets, hard surface, environment, character, creature, export, or any multi-skill Blender workflow.",
+   "files": {
+    "skills/blender/blender-director/references/skill-routing.md": "27e2f594829fd75d9987390bd00bf4e25e2f6f8f71d8c4e28dad7048be2f338a",
+    "skills/blender/blender-director/SKILL.md": "48ab9f42c9ac6a4d564716a0e1ddf7ed92ad247ece1f6d0f45be8d4b1f322e1a"
+   }
+  },
+  {
+   "name": "blender-modeler",
+   "version": "1.0.0",
+   "description": "Core Blender modeling specialist for Edit Mode, modifiers, collections, precision modeling, and scene organization. Use for general 3D modeling, blockouts, cleanup, non-destructive workflows, and scene structure in Blender via MCP.",
+   "files": {
+    "skills/blender/blender-modeler/references/modifier-stack.md": "705b242c0c4f187ef76287a5048f7a28ea7f153c134ca48edcc015af796c900a",
+    "skills/blender/blender-modeler/references/scene-organization.md": "fa659b29d4be872918c3cb45bce294e535e99baa6acb27c6bf3829d381cf21e5",
+    "skills/blender/blender-modeler/SKILL.md": "00835b5d2281ae056e4bd4b167540a10c39ae95d9a9a4f12828ce875dce8c12c"
+   }
+  },
+  {
+   "name": "camera-cinematography",
+   "version": "1.0.0",
+   "description": "Cinematic camera work in Blender including framing, lenses, composition, camera animation, and shot language beyond basic rendering setup via MCP.",
+   "files": {
+    "skills/blender/camera-cinematography/references/camera-move-library.md": "928db1846e42139845360bc5e6c5f8ec0165445ba15c7a262b01a2e175fcaf5b",
+    "skills/blender/camera-cinematography/references/dof-guide.md": "4824aa3465476b94ea76070e33c4c0ae7d78065f71b4da88517e6fba38995b29",
+    "skills/blender/camera-cinematography/references/lens-and-composition.md": "5d706c214dba9fa7f630f5e0634bb9b93ea76a7c77995d2d95d8633006a78375",
+    "skills/blender/camera-cinematography/SKILL.md": "0838fe51a882af69b47d598b09ef3c921852e498a394d35b793d607826e43ece"
+   }
+  },
+  {
+   "name": "compositing",
+   "version": "1.0.0",
+   "description": "Blender compositor workflows for beauty stacks, render passes, color grade, glare, and delivery outputs via MCP.",
+   "files": {
+    "skills/blender/compositing/references/delivery-outputs.md": "9376ba656e36b8cf3d9b3ce09bc4ea357d2b4ef918c86ae06269af24938b0d39",
+    "skills/blender/compositing/references/grade-presets.md": "b35116d7b8b4d4dfe379fbc7b37ee64b7adc4272a49fe04b7f8ece27261e3183",
+    "skills/blender/compositing/references/pass-stack.md": "cd94dee28491713a5b08cf36f119586f77296b7b2f764a190bc530f4dba17e3b",
+    "skills/blender/compositing/SKILL.md": "d33e636d269511fb3b4bb5769562ded33533d9d4b2dce7c67b128d6cbe65ddbd"
+   }
+  },
+  {
+   "name": "environment-artist",
+   "version": "1.0.0",
+   "description": "AAA environment art for modular kits, buildings, terrain, vegetation, architecture, and scene composition. Use for game-optimized environments, storytelling through space, and modular asset pipelines in Blender via MCP.",
+   "files": {
+    "skills/blender/environment-artist/references/composition.md": "422dd5075cf943a3b506fbcd8ae806458f9a0811c14880ee84c9213f50a21277",
+    "skills/blender/environment-artist/references/modular-kits.md": "90cf2c12a88065bb787a6748ce2178a7d73bf02d159aeac0907ece203690bd9b",
+    "skills/blender/environment-artist/SKILL.md": "989c55a26e5db78bf719bfbbe0ba00e0fb1319a4816bce07c08a11472b2cd321"
+   }
+  },
+  {
+   "name": "export-pipeline",
+   "version": "1.0.0",
+   "description": "Production export from Blender to FBX, GLTF, OBJ, USD, and Alembic with scale, pivot, rotation, normals, materials, animation, and collision verification via MCP.",
+   "files": {
+    "skills/blender/export-pipeline/references/engine-import.md": "a3df6b555aa8d55c2ae851537622804234f1613cab54003dfe93f307192cd153",
+    "skills/blender/export-pipeline/SKILL.md": "5e754b14b0cad83a6a9fa939c64082be3b2358c74f4cdad637c8bd179d3314e1"
+   }
+  },
+  {
+   "name": "geometry-nodes",
+   "version": "1.0.0",
+   "description": "Blender Geometry Nodes for procedural modeling, scatter systems, vegetation, buildings, pipes, cables, and reusable node groups. Use for procedural asset generation and instancing pipelines via MCP.",
+   "files": {
+    "skills/blender/geometry-nodes/references/building-generators.md": "18fbd0a59cfb4fd6bc8b15e838699c389b8db48042145d211559839ea2f3ee83",
+    "skills/blender/geometry-nodes/references/scatter-systems.md": "e5554a81f75cf9efb14d59d7be204a7e10e9720c9f693777b3c844f8c17a6957",
+    "skills/blender/geometry-nodes/SKILL.md": "f04add65d17201c3d58d09575fc1da7408e95e270b35614e66bf0928663196d9"
+   }
+  },
+  {
+   "name": "lighting",
+   "version": "1.0.0",
+   "description": "Cinematic and game lighting in Blender including three-point lighting, HDRI, horror lighting, volumetrics, rim lighting, and mood-driven illumination. Use for look development and scene atmosphere via MCP.",
+   "files": {
+    "skills/blender/lighting/references/cinematic-light-rigs.md": "651883fdad2ebba49f12514e01fce10d8e465c047f6e820d3f3a689c23b31e5b",
+    "skills/blender/lighting/references/horror-lighting-setups.md": "5b1b4767983ede817e27d63b5c772bf101842618d9cb4f023a4bf73561250c90",
+    "skills/blender/lighting/SKILL.md": "a9ad1a183a4294c3e87101b63d26303ea499cfe8edc25c3b9a4c73f5e7b34232"
+   }
+  },
+  {
+   "name": "lookdev",
+   "version": "1.0.0",
+   "description": "Look development loop for Blender assets combining materials, lighting, camera, and screenshot comparison until shading reads correctly via MCP.",
+   "files": {
+    "skills/blender/lookdev/references/lookdev-checklist.md": "e32e5e812c5988fcdd4a88893c6df6a88158531b32349c46d642cd55ab785c57",
+    "skills/blender/lookdev/references/lookdev-rig.md": "9ac339934e95926aa795742b97d4d28566550cff18118571800a854aa9eb5a56",
+    "skills/blender/lookdev/SKILL.md": "7eb0de0bebf2c3235f46272f93aafc66c72b10493e0e84d42a5cb7c79395e6ce"
+   }
+  },
+  {
+   "name": "materials",
+   "version": "1.0.0",
+   "description": "Blender PBR and stylized material creation for metal, wood, concrete, fabric, glass, dirt, rust, and procedural shaders. Use for look development, material reuse, and production shading in Blender via MCP.",
+   "files": {
+    "skills/blender/materials/references/procedural-patterns.md": "e425b825109d850269192b5c6a856c33a422974b94b03c1bf2df256376edeb40",
+    "skills/blender/materials/references/surface-recipes.md": "ca3213fd8943042fc4f32c01912ba3c98e04fd836f074b05d6678f96ffa204e7",
+    "skills/blender/materials/SKILL.md": "fc86c8f2e292791a3bc4f238ae0f2120c52d61b393ef922c55860dd2b78e43b6"
+   }
+  },
+  {
+   "name": "procedural-modeling",
+   "version": "1.0.0",
+   "description": "Procedural asset creation for rocks, buildings, vegetation, roads, terrain, pipes, cables, and sci-fi panels using Geometry Nodes and modifier-based workflows in Blender via MCP.",
+   "files": {
+    "skills/blender/procedural-modeling/SKILL.md": "143556702f08e2bcab1d61dc38c0ee953bf90835483ebbaf1058c9e8c2364e03"
+   }
+  },
+  {
+   "name": "prop-artist",
+   "version": "1.0.0",
+   "description": "Everyday and hero prop modeling for furniture, tools, household objects, kitbash parts, and readable game props. Use when hard-surface is too sci-fi/mechanical and the asset is a grounded prop.",
+   "files": {
+    "skills/blender/prop-artist/references/everyday-prop-checklist.md": "e62b07c0c62be963ba101bf1c91340204c750fc244a37f0a156618bc436920c6",
+    "skills/blender/prop-artist/references/kitbash-library.md": "e1c50514a674920efe7ed745d1f21ebc1fb1bdde38ace132909e5524759fc5ea",
+    "skills/blender/prop-artist/references/prop-tiers.md": "8f3427f8c38bc97780ab5f11c86a07d66c08c13b20ba4e7f995859e77eb4af56",
+    "skills/blender/prop-artist/SKILL.md": "f8db44db9707474893cf265592242148cbe7b4a597eed1f017c25131fb2b91ff"
+   }
+  },
+  {
+   "name": "qa-review",
+   "version": "1.0.0",
+   "description": "Production QA gate for Blender assets using viewport screenshots, validation checklists, naming audits, and ship/no-ship verdicts via MCP.",
+   "files": {
+    "skills/blender/qa-review/references/qa-verdict-template.md": "25ed0cd39ebb15385287b41f3f2ababe871b52e80887846013b6d7db5dc6e15f",
+    "skills/blender/qa-review/references/screenshot-angles.md": "5134187e427027fc6fd4187df6be9168e8db361801b08683899ac6c89dfa4091",
+    "skills/blender/qa-review/SKILL.md": "d82b3329b96cccdbf49e6ab0d35b528dec2f79e1c4f14aa5299fdea5a994883e"
+   }
+  },
+  {
+   "name": "realistic-style",
+   "version": "1.0.0",
+   "description": "Photorealistic AAA art direction for Blender including photogrammetry cleanup, real-world scale, high-poly workflows, PBR accuracy, and scan optimization. Use for cinematic and AAA game realism.",
+   "files": {
+    "skills/blender/realistic-style/references/pbr-values.md": "1da57036ca3897796b40c2c802fb0f8fe3a3300b101c78964a51366ce003954d",
+    "skills/blender/realistic-style/references/scan-cleanup.md": "afedf1eed50739af7d1868155cd3c56356770638c6a49d477adb459498d6d266",
+    "skills/blender/realistic-style/SKILL.md": "1e61757ec4f9fed5502e7a2c145bf1a8b01da3a6e0988b32c042d1eeeab1b491"
+   }
+  },
+  {
+   "name": "rendering",
+   "version": "1.0.0",
+   "description": "Blender rendering with Cycles and Eevee including sampling, denoising, camera setup, render passes, color management, and render optimization. Use for final output and look validation via MCP.",
+   "files": {
+    "skills/blender/rendering/references/npr-rendering.md": "9fef29b76905d04dbe5ab905b0073a14465531ef7d750491637d91563c1618ff",
+    "skills/blender/rendering/references/render-passes.md": "3bd1590431349b76ccb82a3d3589779baa29b1426c42f900cca19c1332f1a313",
+    "skills/blender/rendering/SKILL.md": "a2d828d7ca2b673263c85c980bc700b5dfb437690d6555381a3027772dd46a15"
+   }
+  },
+  {
+   "name": "scene-assembly",
+   "version": "1.0.0",
+   "description": "Large scene layout in Blender with collections, linking, overrides, streaming-friendly organization, and set assembly via MCP.",
+   "files": {
+    "skills/blender/scene-assembly/references/collection-template.md": "cac0ee86159b18a1acacfc90d04c16261a5ddbe89dfcae5a813331ae603555e6",
+    "skills/blender/scene-assembly/references/linking-overrides.md": "dabce0052c44b45b530430577e857f012b5edb22824f04dddd37e8c7aaeff0c1",
+    "skills/blender/scene-assembly/SKILL.md": "9aad0ebdeac897304989b9a06efdaa566a76962ef9409e6e4076474dec23e34f"
+   }
+  },
+  {
+   "name": "set-dressing",
+   "version": "1.0.0",
+   "description": "Set dressing and environmental storytelling placement for interiors and exteriors using prop density, narrative clusters, and readability rules via MCP.",
+   "files": {
+    "skills/blender/set-dressing/references/density-map.md": "cd0cf82bb1da84a5919ef27c197650116f6967cfb8256c44d3d7af10ff1132ad",
+    "skills/blender/set-dressing/references/story-clusters.md": "6749d8e2abfdd2ecb59bfb976b893ed1e5fe618e64810866c27ea1c5da2a3714",
+    "skills/blender/set-dressing/SKILL.md": "c35d19573a97282de73f1fe1e1ab9e447d279052a98db76c8faec8a3cd3fbd6b"
+   }
+  },
+  {
+   "name": "texture-workflow",
+   "version": "1.0.0",
+   "description": "Production texture workflow for atlases, baking AO/curvature/normal/roughness maps, decals, and texture memory optimization. Use for game-ready texture pipelines in Blender via MCP.",
+   "files": {
+    "skills/blender/texture-workflow/references/bake-troubleshooting.md": "13d12f59de2a70e76b02f6e611acd9582c283ba6d829cbe3fa513f361d04a026",
+    "skills/blender/texture-workflow/references/orm-packing.md": "9b8b1cac124820d8d0fe0e6d4f610d55532caaffd446e6a3aed1a47f26eb5d6c",
+    "skills/blender/texture-workflow/SKILL.md": "9f8b86bc7fb7350d3195c7a641fa6fc33e6350fbf1364ed55330ff8b04249a9b"
+   }
+  },
+  {
+   "name": "uv-workflow",
+   "version": "1.0.0",
+   "description": "Production UV unwrapping for seam placement, UV packing, texel density, UDIM, lightmap UVs, and modular UV layouts. Use when preparing meshes for texturing and engine export in Blender via MCP.",
+   "files": {
+    "skills/blender/uv-workflow/references/texel-density.md": "3b0b6bcb6468f1f630496176fe28ecd128f1638028260ba6f546324ddf9f3dcf",
+    "skills/blender/uv-workflow/references/trim-sheets.md": "5b16006a6b4fe5107404ec404b9c27f9393613e2d6fdbdd63ab04dd2458b08e4",
+    "skills/blender/uv-workflow/SKILL.md": "1e55a08843199640cc9d6a957ff40f96d077c00d74d6e1d95b81da8adceaba8b"
+   }
+  },
+  {
+   "name": "vegetation-artist",
+   "version": "1.0.0",
+   "description": "Vegetation and foliage authoring for Blender including trees, plants, grass cards, canopy LODs, and game-friendly leaf atlases via MCP.",
+   "files": {
+    "skills/blender/vegetation-artist/references/leaf-atlas.md": "40b60d3d2ea7ac44feb1641574fb96c6929d84e4379ea7c43db21fede26ff677",
+    "skills/blender/vegetation-artist/references/tree-lod.md": "658a4689ef1071cfbe3330dce7b44b5641f54971274bdb450a32a4097bef3a9c",
+    "skills/blender/vegetation-artist/references/wind-vertex-colors.md": "d4c65000899c94ca72fc7c701ce87c21db859927b6ba41ecfba6feb6e2fb16a9",
+    "skills/blender/vegetation-artist/SKILL.md": "3b1f43f0f456b95f5c00f1372f64db75f34967c581b02068d80ee6ef63d476ec"
+   }
+  }
+ ]
+}

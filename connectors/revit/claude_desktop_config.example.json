@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "pyrevit": { "command": "pyrevit", "args": ["mcp"] }
+  }
+}
